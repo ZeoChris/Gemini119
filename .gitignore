@@ -1,0 +1,17 @@
+# 渲染与抽帧产物：可由代码重新生成，不入库
+out/
+qa/cut*/
+qa/final-check/
+qa/tmp/
+qa/*.png
+qa/*.jpg
+
+# 编辑器临时会话与旧版备份
+.showreel-editor/
+qa/stage2d-before-mouse.js
+-
+
+# 系统与依赖
+node_modules/
+Thumbs.db
+.DS_Store
